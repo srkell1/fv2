@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Floor Visualizer",
+  "description": "A mobile-first floor visualization web application. Upload or capture an image of your room, select a new floor texture, and see a photorealistic before-and-after comparison. Manage floor options in an admin panel, with all data stored locally in your browser using IndexedDB.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
